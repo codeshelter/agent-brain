@@ -27,6 +27,7 @@ Requires Python 3 on PATH. Restart Claude Code after installing.
 | Existing project, no brain yet | `/onboard-project <name>`: finds its folders and history, creates the brain, consolidates state and cards, shows it for review. |
 | Brand-new project | `/onboard-project <name>` and give the goal + first steps. |
 | End of meaningful work | `/handoff`: updates state and cards, saves to the brain's local git. |
+| Multi-step task that should run without you checking every step | `/super-agent`: writes the check first, loops on evidence, splits independent parts into parallel `super-agent` workers, gates each change by how hard it is to undo, and saves lessons as Standing rules. |
 
 ## MCP servers (Jira, Redmine, Nexus)
 
@@ -69,7 +70,8 @@ to the project repo's `.git/info/exclude`; commit it to the project repo only if
 | Path | What |
 |---|---|
 | `hooks/hooks.json` | SessionStart: injects the always-on rules, and the project's brain if there is one |
-| `skills/handoff`, `skills/onboard-project` | The two workflows |
+| `skills/handoff`, `skills/onboard-project` | The two brain workflows |
+| `skills/super-agent`, `agents/super-agent.md` | Harness / loop / graph / learning protocol and its worker node. Lessons are `[LAYER]`-tagged Standing rules, so they load at the next session start; `[GATE]` rules mark what a project cannot undo. |
 | `rules/karpathy-guidelines.md` | Always on in every session |
 | `rules/git-commits.md` | Always on: pure human commit/merge/PR messages, **no AI footer anywhere** |
 | `rules/jira.md` | Rule book for creating, commenting on and closing Jira issues |
