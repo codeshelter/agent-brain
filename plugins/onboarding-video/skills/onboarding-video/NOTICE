@@ -1,0 +1,37 @@
+onboarding-video
+Copyright 2026 Achmad Fienan Rahardianto
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository contains only the skill's own files. It does not include, copy or modify any of the software or data
+below; it runs them on the user's machine, where each is installed separately and stays under its own licence and
+copyright. This list is for attribution and is not legal advice: read each project's licence before you redistribute
+it or a video made with it.
+
+Used when a video is built
+
+- archify (diagram clips)
+  Copyright (c) 2026 tt-a1i (Archify); Copyright (c) 2025 Cocoon AI (archify originated from
+  Cocoon-AI/architecture-diagram-generator). Apache License 2.0, with historical MIT grants in its LICENSE-MIT.
+  https://github.com/tt-a1i/archify
+  The diagram frames it renders embed JetBrains Mono, Copyright 2020 The JetBrains Mono Project Authors, SIL Open
+  Font License 1.1 (https://github.com/JetBrains/JetBrainsMono), and may carry icons from Simple Icons (CC0 1.0;
+  brand marks keep their owners' trademark terms; see archify's THIRD_PARTY_NOTICES.md).
+
+- Kokoro-82M (narration voice model)
+  By hexgrad, Apache License 2.0 (as stated in the kokoro-onnx README). https://huggingface.co/hexgrad/Kokoro-82M
+
+- kokoro-onnx (runs the model)
+  Copyright (c) 2025 github.com/thewh1teagle, MIT License. https://github.com/thewh1teagle/kokoro-onnx
+  Its espeakng-loader package ships espeak-ng, which is licensed under the GNU GPL v3 or later.
+
+- onnxruntime: Copyright Microsoft Corporation, MIT License.
+- soundfile: Copyright Bastian Bechtold, BSD 3-Clause License (the wheel bundles libsndfile, LGPL).
+- numpy: Copyright NumPy Developers, BSD 3-Clause License (and the licences listed in its package metadata).
+- FFmpeg (joins and encodes the video): Copyright the FFmpeg developers, LGPL or GPL depending on the build installed.
+- Chrome or Chromium (draws the cards and screenshot slides): Copyright The Chromium Authors, BSD 3-Clause License.
+- DejaVu Sans, if installed (the first font the card and screenshot slides name): Copyright Bitstream, Inc. and the
+  DejaVu authors, a free licence permitting use and embedding.
+
+A video made with this skill also contains the application screenshots, names and branding you give it. Those belong
+to their owners; make sure you may use them.

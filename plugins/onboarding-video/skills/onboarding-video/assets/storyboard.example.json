@@ -1,0 +1,122 @@
+{
+  "title": "Example app onboarding",
+  "output": "example-onboarding.mp4",
+  "images": "images",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "palette": {
+    "ink": "#323C64",
+    "muted": "#5564A5",
+    "accent": "#7382E6",
+    "soft": "#96AFFF",
+    "tint": "#CDDCFF",
+    "background": "#ffffff"
+  },
+  "views": {
+    "features": {
+      "type": "architecture",
+      "input": "features.example.json"
+    }
+  },
+  "clips": [
+    {
+      "type": "card",
+      "kind": "title",
+      "heading": "Example",
+      "sub": "A shared notebook",
+      "lines": [
+        "Onboarding",
+        "What the app does, and what is new in version 2.0"
+      ],
+      "say": "Welcome to Example. This short tour shows what the app does, and what is new in version two."
+    },
+    {
+      "type": "card",
+      "kind": "section",
+      "label": "Part 1",
+      "heading": "What Example does",
+      "lines": [
+        "The features you already have"
+      ],
+      "say": "Part one. What Example does."
+    },
+    {
+      "type": "diagram",
+      "view": "features",
+      "title": "Write locally, publish when ready",
+      "body": "Drafts are saved on your machine until you publish.",
+      "focus": [
+        "user",
+        "editor",
+        "drafts",
+        "server"
+      ],
+      "trace": {
+        "edges": [
+          "e-use",
+          "e-save",
+          "e-publish"
+        ]
+      },
+      "say": "You write in the editor. Drafts are saved on your machine, and reach the server when you publish."
+    },
+    {
+      "type": "shot",
+      "label": "Part 1 \u00b7 Editor",
+      "title": "The editor",
+      "imgs": [
+        {
+          "img": "editor.png",
+          "caption": "Pages on the left, the draft in the middle"
+        }
+      ],
+      "say": "This is the editor. Your pages are on the left, and the draft you are writing is in the middle."
+    },
+    {
+      "type": "card",
+      "kind": "section",
+      "label": "Part 2",
+      "heading": "New in 2.0",
+      "lines": [
+        "What this release adds"
+      ],
+      "say": "Part two. What is new in version two."
+    },
+    {
+      "type": "diagram",
+      "view": "features",
+      "badge": "New in 2.0",
+      "title": "Search works offline",
+      "body": "A local index answers searches without the server.",
+      "focus": [
+        "server",
+        "index",
+        "search"
+      ],
+      "trace": {
+        "edges": [
+          "e-sync",
+          "e-find"
+        ]
+      },
+      "say": "Search now works offline. A local index is kept in sync, and answers without the server."
+    },
+    {
+      "type": "card",
+      "kind": "closing",
+      "heading": "You are ready to start",
+      "sub": "Example 2.0",
+      "lines": [
+        "Create a page",
+        "Publish when it is ready",
+        "The user guide covers every view"
+      ],
+      "say": "That is Example. Thanks for watching."
+    }
+  ],
+  "speed": 1.0,
+  "presenter": {
+    "name": "Sam",
+    "role": "Example support specialist"
+  }
+}

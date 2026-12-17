@@ -1,0 +1,47 @@
+{
+  "title": "Example app walkthrough",
+  "output": "example-walkthrough.mp4",
+  "images": "shots",
+  "targets": "shots/targets.json",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 1.0,
+  "crf": 27,
+  "decoration": "corner",
+  "palette": { "ink": "#323C64", "muted": "#5564A5", "accent": "#7382E6", "soft": "#96AFFF", "tint": "#CDDCFF", "background": "#ffffff" },
+  "views": { "features": { "type": "architecture", "input": "features.example.json" } },
+  "clips": [
+    { "type": "card", "kind": "title", "chapter": "Welcome", "heading": "Example", "sub": "A shared notebook",
+      "lines": ["Onboarding", "Write locally, publish when ready"],
+      "say": "Welcome to Example. This short tour shows how to sign in, write a page, and publish it.",
+      "say_id": "Selamat datang di Example. Tur singkat ini menunjukkan cara masuk, menulis halaman, dan menerbitkannya." },
+
+    { "type": "diagram", "view": "features", "chapter": "How it fits together", "title": "Write locally, publish when ready",
+      "body": "Drafts are saved on your machine until you publish.",
+      "focus": ["user", "editor", "drafts", "server"], "trace": { "edges": ["e-use", "e-save", "e-publish"] },
+      "say": "You write in the editor, your drafts stay on your machine, and publishing sends them to the shared workspace.",
+      "say_id": "Anda menulis di editor, draf tetap ada di komputer Anda, dan menerbitkan akan mengirimnya ke ruang kerja bersama." },
+
+    { "type": "walk", "chapter": "Sign in", "steps": [
+      { "img": "login", "target": "login.fields", "action": "click",
+        "say": "First, sign in. Type your user name and password here.",
+        "say_id": "Pertama, masuk. Ketik nama pengguna dan kata sandi Anda di sini." },
+      { "img": "login", "target": "login.button", "action": "click",
+        "say": "Then click Sign in.", "say_id": "Lalu klik Sign in." }
+    ]},
+
+    { "type": "walk", "chapter": "Write and publish", "steps": [
+      { "img": "home", "target": "home.search", "action": "click",
+        "say": "Use the search box to find a page.", "say_id": "Gunakan kotak pencarian untuk mencari halaman." },
+      { "img": "home", "target": "home.new", "action": "click",
+        "say": "Click New page to start writing.", "say_id": "Klik New page untuk mulai menulis." },
+      { "img": "editor", "target": "editor.publish", "action": "hover",
+        "say": "Nothing is shared until you click Publish.", "say_id": "Tidak ada yang dibagikan sampai Anda mengklik Publish." }
+    ]},
+
+    { "type": "card", "kind": "closing", "chapter": "You are ready", "heading": "You are ready",
+      "lines": ["Write in the editor", "Publish when ready"],
+      "say": "That is all you need to get started. Write first, and publish when you are ready.",
+      "say_id": "Itu saja yang Anda perlukan untuk memulai. Tulis dulu, lalu terbitkan saat Anda siap." }
+  ]
+}

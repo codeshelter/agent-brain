@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": { "title": "Example app", "output": "features.html", "quality_profile": "showcase" },
+  "components": [
+    { "id": "user", "type": "external", "label": "User", "sublabel": "team member", "pos": [40, 40], "size": [170, 64] },
+    { "id": "editor", "type": "frontend", "label": "Editor", "sublabel": "write and review", "pos": [300, 40], "size": [170, 64] },
+    { "id": "drafts", "type": "messagebus", "label": "Drafts", "sublabel": "saved locally", "pos": [560, 40], "size": [170, 64] },
+    { "id": "server", "type": "cloud", "label": "Server", "sublabel": "shared workspace", "pos": [820, 40], "size": [170, 64] },
+    { "id": "search", "type": "frontend", "label": "Search", "sublabel": "across every page", "pos": [560, 200], "size": [170, 64] },
+    { "id": "index", "type": "database", "label": "Local index", "sublabel": "offline copy", "pos": [820, 200], "size": [170, 64] }
+  ],
+  "connections": [
+    { "id": "e-use", "from": "user", "to": "editor", "label": "writes in", "variant": "emphasis" },
+    { "id": "e-save", "from": "editor", "to": "drafts", "label": "autosave" },
+    { "id": "e-publish", "from": "drafts", "to": "server", "label": "publish", "variant": "emphasis" },
+    { "id": "e-sync", "from": "server", "to": "index", "label": "sync" },
+    { "id": "e-find", "from": "index", "to": "search", "label": "results" }
+  ]
+}

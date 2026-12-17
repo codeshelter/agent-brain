@@ -15,6 +15,7 @@ folder, `<project root>/.agent-brain/`, on the machine where the project lives.
 | `jira` | MCP servers `jira-onprem` + `jira-portfolio` | `uv`, Jira URL + PAT |
 | `redmine` | MCP server `redmine` | `uv`, Redmine URL + API key |
 | `nexus` | MCP server `nexus` | `uv`, Nexus URL + user + password |
+| `onboarding-video` | Skill that builds narrated onboarding and release videos (MP4) | `ffmpeg`, `node`, Chrome, the `archify` skill; Linux |
 
 ## Install on a machine
 
@@ -29,6 +30,7 @@ In Claude Code:
 /plugin install jira@agent-brain                 # optional
 /plugin install redmine@agent-brain              # optional
 /plugin install nexus@agent-brain                # optional
+/plugin install onboarding-video@agent-brain     # optional
 ```
 Or run `/plugin`, open the `agent-brain` marketplace and tick the ones you want.
 Restart Claude Code after installing.

@@ -57,6 +57,16 @@
         "name": "codeshelter"
       },
       "category": "integration"
+    },
+    {
+      "name": "onboarding-video",
+      "source": "./plugins/onboarding-video",
+      "description": "Narrated onboarding, product-tour or release videos (1080p MP4) from an app's docs, changelog and screenshots: cards, animated archify diagrams, a screenshot walkthrough, local Kokoro text-to-speech, chapters and subtitles. Needs ffmpeg, node, Chrome and the archify skill.",
+      "version": "0.1.0",
+      "author": {
+        "name": "codeshelter"
+      },
+      "category": "content"
     }
   ]
 }
