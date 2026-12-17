@@ -1,7 +1,7 @@
 {
   "name": "jira",
   "description": "MCP servers for Jira Server/Data Center: jira-onprem (mcp-atlassian) and jira-portfolio (Advanced Roadmaps). Needs a Jira URL and personal access token.",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "author": {
     "name": "codeshelter"
   },

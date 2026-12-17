@@ -552,18 +552,23 @@ def cmd_check_repo(mode):
         args = ["git", "diff", "--cached", "--name-only", "--diff-filter=ACMR"]
     else:
         args = ["git", "ls-files", "--cached", "--others", "--exclude-standard"]
-    files = subprocess.run(args, cwd=PLUGIN_ROOT, capture_output=True, text=True,
+    # The plugin lives in plugins/agent-brain/ of the marketplace repo: git paths are
+    # relative to the repo root, the exemptions below to this plugin's own folders.
+    repo = Path(subprocess.run(["git", "rev-parse", "--show-toplevel"], cwd=PLUGIN_ROOT,
+                               capture_output=True, text=True, check=True).stdout.strip())
+    files = subprocess.run(args, cwd=repo, capture_output=True, text=True,
                            check=True).stdout.splitlines()
     total = 0
     for rel in files:
-        if rel.startswith("tools/"):
+        path = (repo / rel).resolve()
+        if path.is_relative_to(PLUGIN_ROOT / "tools"):
             continue  # the pattern definitions themselves
         if rel.startswith(BRAIN) or "/cards/" in rel or rel.endswith("STATE.md") \
-                and not rel.startswith("templates/"):
+                and not path.is_relative_to(TEMPLATES):
             print(f"PROJECT DATA {rel}: project brains belong in the project folder")
             total += 1
             continue
-        for n, label, val in scan_text(read_text(PLUGIN_ROOT / rel) or ""):
+        for n, label, val in scan_text(read_text(path) or ""):
             total += 1
             print(f"LEAK {rel}:{n}: {label}: {mask(val)}")
     if total:

@@ -1,7 +1,7 @@
 {
   "name": "nexus",
   "description": "MCP server for Sonatype Nexus Repository 3 (about 90 REST tools). Needs a Nexus URL, user and password.",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "author": {
     "name": "codeshelter"
   },

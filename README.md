@@ -88,7 +88,10 @@ to the project repo's `.git/info/exclude`; commit it to the project repo only if
 
 ## Repo contents
 
-Core `agent-brain` plugin (repo root):
+The repo root holds only `.claude-plugin/marketplace.json` (lists all five plugins) and this
+README. Every plugin has its own folder `plugins/<name>/` with its own `.claude-plugin/plugin.json`.
+
+Core plugin, `plugins/agent-brain/`:
 
 | Path | What |
 |---|---|
@@ -104,10 +107,12 @@ Core `agent-brain` plugin (repo root):
 | `tools/commit-msg` | Git hook that rejects AI/agent footers; copy into any repo's `.git/hooks/` |
 | `tools/pre-commit` | `check-repo`: blocks project data, internal hosts/IPs and secrets in this repo |
 
-Other plugins (`plugins/<name>/`, each with its own `.claude-plugin/plugin.json`):
+Other plugins:
 
 | Path | What |
 |---|---|
-| `plugins/super-agent/skills/super-agent`, `plugins/super-agent/agents/super-agent.md` | Harness / loop / graph / learning protocol and its worker node |
+| `plugins/super-agent/` | `skills/super-agent` + `agents/super-agent.md`: harness / loop / graph / learning protocol and its worker node |
 | `plugins/jira/mcp/`, `plugins/redmine/mcp/`, `plugins/nexus/mcp/` | Source of each MCP server |
-| `.claude-plugin/marketplace.json` | Lists all five plugins |
+
+Working on this repo: `cp plugins/agent-brain/tools/pre-commit .git/hooks/pre-commit` (leak scan of
+the whole repo) and `cp plugins/agent-brain/tools/commit-msg .git/hooks/commit-msg` (footer guard).
