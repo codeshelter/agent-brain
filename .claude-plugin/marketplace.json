@@ -1,15 +1,62 @@
 {
   "name": "agent-brain",
-  "owner": { "name": "codeshelter" },
-  "metadata": { "description": "agent-brain plugin marketplace", "version": "0.5.0" },
+  "owner": {
+    "name": "codeshelter"
+  },
+  "metadata": {
+    "description": "agent-brain marketplace: install each plugin on its own",
+    "version": "0.6.0"
+  },
   "plugins": [
     {
       "name": "agent-brain",
       "source": "./",
-      "description": "Per-project STATE.md + local board in <project>/.agent-brain, injected at session start; /handoff and /onboard-project; always-on Karpathy guidelines; MCP servers for Jira, Redmine, Nexus.",
-      "version": "0.5.0",
-      "author": { "name": "codeshelter" },
+      "description": "Per-project STATE.md + local board in <project>/.agent-brain, injected at session start; /handoff and /onboard-project; always-on Karpathy guidelines and rule books.",
+      "version": "0.6.0",
+      "author": {
+        "name": "codeshelter"
+      },
       "category": "workflow"
+    },
+    {
+      "name": "super-agent",
+      "source": "./plugins/super-agent",
+      "description": "/super-agent: runs multi-step tasks through harness, loop, graph and learning layers (check written first, evidence-based retries, parallel worker nodes, gates by cost of undo, lessons saved as rules). Uses an agent-brain when the project has one.",
+      "version": "0.6.0",
+      "author": {
+        "name": "codeshelter"
+      },
+      "category": "workflow"
+    },
+    {
+      "name": "jira",
+      "source": "./plugins/jira",
+      "description": "MCP servers for Jira Server/Data Center: jira-onprem (mcp-atlassian) and jira-portfolio (Advanced Roadmaps). Needs a Jira URL and personal access token.",
+      "version": "0.6.0",
+      "author": {
+        "name": "codeshelter"
+      },
+      "category": "integration"
+    },
+    {
+      "name": "redmine",
+      "source": "./plugins/redmine",
+      "description": "MCP server for Redmine issues and projects. Needs a Redmine URL and API key.",
+      "version": "0.6.0",
+      "author": {
+        "name": "codeshelter"
+      },
+      "category": "integration"
+    },
+    {
+      "name": "nexus",
+      "source": "./plugins/nexus",
+      "description": "MCP server for Sonatype Nexus Repository 3 (about 90 REST tools). Needs a Nexus URL, user and password.",
+      "version": "0.6.0",
+      "author": {
+        "name": "codeshelter"
+      },
+      "category": "integration"
     }
   ]
 }

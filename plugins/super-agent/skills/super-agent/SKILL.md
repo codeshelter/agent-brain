@@ -16,8 +16,9 @@ GRAPH   = what happens NEXT         -> authority
 Climb only as high as the task needs. Most single-unit tasks finish at Level 4 (Step 3).
 Use the graph (Step 4) only when the work has 2+ pieces that can fail separately.
 
-`$BRAIN_TOOL` = the `Tool:` command printed in this session's agent-brain context.
-`$BRAIN_TOOL where` prints the project's brain directory, or nothing if it has none.
+The agent-brain plugin is optional. If this session shows an agent-brain context, `$BRAIN_TOOL` is
+the `Tool:` command it prints, and the project "has a brain" when `$BRAIN_TOOL where` prints a
+directory. With no agent-brain context, every step below uses its no-brain path.
 
 ## Step 0: Load lessons (Level 7, read side)
 
@@ -102,7 +103,7 @@ A repeated SAW means more effort will not help. A loop can fix the work, not the
 2. For every arrow ask: **"What breaks if B starts before A finishes?"** If nothing, delete the arrow.
 3. Cut where things fail separately; merge things that always fail together.
 4. Same-answer test: deterministic steps (merge, sort, dedupe, count, format) are code, not agents.
-5. Dispatch independent nodes **in one message** as `agent-brain:super-agent` subagents, each with its own
+5. Dispatch independent nodes **in one message** as `super-agent:super-agent` subagents, each with its own
    context. Never let a node read another node's conclusions before producing its own.
    Each brief must contain: GOAL, GREEN for that node, FENCE, NEVER, DEAD ENDS (from lessons).
 6. Each node runs its own Level 4 loop and returns the structured report (see the plugin's agents/super-agent.md).
