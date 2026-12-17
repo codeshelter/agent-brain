@@ -1,7 +1,7 @@
 {
   "name": "super-agent",
   "description": "/super-agent: runs multi-step tasks through harness, loop, graph and learning layers (check written first, evidence-based retries, parallel worker nodes, gates by cost of undo, lessons saved as rules). Uses an agent-brain when the project has one.",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "author": {
     "name": "codeshelter"
   },

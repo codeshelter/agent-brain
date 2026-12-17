@@ -27,6 +27,19 @@ directory. With no agent-brain context, every step below uses its no-brain path.
   super-agent lessons for this project.
 - **No brain:** read `.super-agent/LESSONS.md` in the project, if it exists.
 - Always also read `~/.claude/super-agent/LESSONS.md` (lessons that hold in every project).
+  It lives outside the plugin because plugin updates replace the plugin folder.
+  **If it does not exist, create it** with exactly this content, then read it.
+  Never overwrite or reset an existing file: it holds this machine's lessons.
+
+  ```
+  # Super-agent lessons (global)
+
+  One rule per line: `- [LAYER] <rule>  (from: <date>, <task>)`.
+  LAYER is HARNESS, HARNESS-MEMORY, LOOP, or GRAPH. Rules, not stories.
+
+  - [LOOP] A fix is not GREEN without a test that failed before the change and passes after.  (from: seed)
+  - [GRAPH] Audit nodes never read each other's output before producing their own.  (from: seed)
+  ```
 
 Apply every rule to the layer it names below. Rules, not transcripts.
 
