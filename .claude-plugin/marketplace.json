@@ -71,8 +71,8 @@
     {
       "name": "film",
       "source": "./plugins/film",
-      "description": "/film: working order and rules for animated story films (true stories, data films, trailers, covers) from idea to posting: sourced facts, script approval before voices, shot plan, check sheets, delivery package, and a clear yes before anything is public.",
-      "version": "0.1.0",
+      "description": "/film: working order and rules for animated story films (true stories, data films, anime style, trailers, covers) from idea to posting: sourced facts, script approval before voices, shot plan, check sheets, delivery package, and a clear yes before anything is public.",
+      "version": "0.2.0",
       "author": {
         "name": "codeshelter"
       },

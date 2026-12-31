@@ -116,7 +116,7 @@ Other plugins:
 | Path | What |
 |---|---|
 | `plugins/super-agent/` | `skills/super-agent` + `agents/super-agent.md`: harness / loop / graph / learning protocol and its worker node |
-| `plugins/film/` | `skills/film`: working order and stops, with references for story and facts, picture and sound, check and delivery |
+| `plugins/film/` | `skills/film`: working order and stops, with references for story and facts, picture and sound, anime style, check and delivery |
 | `plugins/jira/mcp/`, `plugins/redmine/mcp/`, `plugins/nexus/mcp/` | Source of each MCP server |
 
 Working on this repo: `cp plugins/agent-brain/tools/pre-commit .git/hooks/pre-commit` (leak scan of

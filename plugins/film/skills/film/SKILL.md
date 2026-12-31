@@ -1,6 +1,6 @@
 ---
 name: film
-description: Use when the user types /film, or asks to make, continue, change, check, render, or post an animated film, story video, documentary, trailer, Short, TikTok video, hook cover, or film script, including data and diagrams inside a film.
+description: Use when the user types /film, or asks to make, continue, change, check, render, or post an animated film, story video, documentary, anime, trailer, Short, TikTok video, hook cover, or film script, including data and diagrams inside a film.
 ---
 
 # Film: from idea to posted film
@@ -26,12 +26,14 @@ each other) may be at different steps.
 | 1 | **Facts** | every claim has a source with a full URL that was really opened | `references/story-and-facts.md` |
 | 2 | **Script** | every line has its picture and its source beside it; **STOP 1** | same |
 | 3 | **Voices** | every line was listened to or transcribed, and is right | `references/picture-and-sound.md` |
-| 4 | **Shot plan** | every line has a shot size and an angle | same |
+| 4 | **Shot plan** | every line, and every silent action, has a shot size and an angle | same |
 | 5 | **Drawings** | each one was looked at in full size | same |
 | 6 | **Sizes** | every place is measured, every figure has a height in metres | same |
 | 7 | **Test pictures** | one from the middle of each scene and one in each movement were looked at | same |
 | 8 | **Render and check** | the whole checklist was gone through on the finished film | `references/check-and-delivery.md` |
 | 9 | **Deliver** | film, three covers and all texts are with the owner; **STOP 2**, then **STOP 3** | same |
+
+**Anime style:** when the owner asks for anime, or the film is already in it, also read `references/anime-style.md` before step 4.
 
 A trailer, a short version or a cover uses the same steps; skip only what does not exist in it (a trailer without voices has no step 3).
 
