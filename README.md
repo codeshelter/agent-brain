@@ -16,6 +16,7 @@ folder, `<project root>/.agent-brain/`, on the machine where the project lives.
 | `redmine` | MCP server `redmine` | `uv`, Redmine URL + API key |
 | `nexus` | MCP server `nexus` | `uv`, Nexus URL + user + password |
 | `onboarding-video` | Skill that builds narrated onboarding and release videos (MP4) | `ffmpeg`, `node`, Chrome, the `archify` skill; Linux |
+| `film` | `/film` skill: nine steps and rules for animated story films, with three stops for the owner's yes | nothing else; made for Viral Studio, usable without it |
 
 ## Install on a machine
 
@@ -31,6 +32,7 @@ In Claude Code:
 /plugin install redmine@agent-brain              # optional
 /plugin install nexus@agent-brain                # optional
 /plugin install onboarding-video@agent-brain     # optional
+/plugin install film@agent-brain                 # optional
 ```
 Or run `/plugin`, open the `agent-brain` marketplace and tick the ones you want.
 Restart Claude Code after installing.
@@ -114,6 +116,7 @@ Other plugins:
 | Path | What |
 |---|---|
 | `plugins/super-agent/` | `skills/super-agent` + `agents/super-agent.md`: harness / loop / graph / learning protocol and its worker node |
+| `plugins/film/` | `skills/film`: working order and stops, with references for story and facts, picture and sound, check and delivery |
 | `plugins/jira/mcp/`, `plugins/redmine/mcp/`, `plugins/nexus/mcp/` | Source of each MCP server |
 
 Working on this repo: `cp plugins/agent-brain/tools/pre-commit .git/hooks/pre-commit` (leak scan of
